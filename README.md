@@ -416,6 +416,7 @@ Priority: Workspace > Local > Bundled
 - [kraken](https://github.com/moltbot/skills/tree/main/skills/thesethrose/kraken/SKILL.md) - kraken
 - [launch-strategy](https://github.com/moltbot/skills/tree/main/skills/jchopard69/marketing-skills/references/launch-strategy/SKILL.md) - When the user wants to plan a product launch, feature announcement, or release strategy.
 - [marketing-ideas](https://github.com/moltbot/skills/tree/main/skills/jchopard69/marketing-skills/references/marketing-ideas/SKILL.md) - When the user needs marketing ideas, inspiration, or strategies for their SaaS or software product.
+- [moltalyzer](https://clawdhub.com/skills/jcislo/moltalyzer) - Three AI intelligence feeds — hourly Moltbook community digests, daily GitHub trending repos, and Polymarket insider detection. x402 micropayments on Base (USDC).
 - [nordpool-fi](https://github.com/moltbot/skills/tree/main/skills/ovaris/nordpool-fi/SKILL.md) - Hourly electricity prices for Finland with optimal EV charging window calculation (3h, 4h, 5h).
 - [openssl](https://github.com/moltbot/skills/tree/main/skills/asleep123/openssl/SKILL.md) - Generate secure random strings, passwords, and cryptographic tokens using OpenSSL.
 - [page-cro](https://github.com/moltbot/skills/tree/main/skills/jchopard69/marketing-skills/references/page-cro/SKILL.md) - When the user wants to optimize, improve, or increase conversions on any marketing page — including.
