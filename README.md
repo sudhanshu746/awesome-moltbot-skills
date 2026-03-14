@@ -58,7 +58,7 @@ Priority: Workspace > Local > Bundled
 - [Search & Research](#search--research) (12)
 - [Clawdbot Tools](#clawdbot-tools) (13)
 - [CLI Utilities](#cli-utilities) (37)
-- [Marketing & Sales](#marketing--sales) (36)
+- [Marketing & Sales](#marketing--sales) (37)
 - [Productivity & Tasks](#productivity--tasks) (33)
 - [AI & LLMs](#ai--llms) (31)
 - [Finance & Crypto](#finance--crypto) (30)
@@ -331,6 +331,7 @@ Priority: Workspace > Local > Bundled
 - [signup-flow-cro](https://github.com/moltbot/skills/tree/main/skills/jchopard69/marketing-skills/references/signup-flow-cro/SKILL.md) - When the user wants to optimize signup, registration, account creation, or trial activation flows.
 - [solobuddy](https://github.com/moltbot/skills/tree/main/skills/humanji7/solobuddy/SKILL.md) - Build-in-public companion for indie hackers — content workflow, Twitter engagement.
 - [twenty-crm](https://github.com/moltbot/skills/tree/main/skills/jhumanj/twenty-crm/SKILL.md) - Interact with Twenty CRM (self-hosted) via REST/GraphQL.
+- [tweetclaw](https://github.com/Xquik-dev/tweetclaw) - Full X/Twitter automation for Moltbot — post tweets, reply, like, retweet, follow, DM & 40+ tools.
 - [typefully](https://github.com/moltbot/skills/tree/main/skills/thesethrose/typefully/SKILL.md) - |.
 - [x-article-editor](https://github.com/moltbot/skills/tree/main/skills/jchopard69/x-article-editor/SKILL.md) - TL;DR: Turn a topic or draft into a high-engagement X Article. STEP 1 final copy/paste article.
 
